@@ -1,24 +1,57 @@
+
 # Digital Human Portfolio
 
-An English-language personal portfolio for digital human memorial services, product design and international exploration. The site has a 12-sentence professional introduction, an implemented collaboration case, technology research directions, a film gallery, and a proposed roadmap.
+### Preserving Memories. Reimagining Legacy.
 
-## Preview
-Open `index.html` in any modern browser. No installation, framework or build command is required.
+**Su Ziteng | Product Designer & Digital Human Entrepreneur**
 
-## Before publishing
-- Confirm the display name `Ziteng` and the 12-sentence introduction.
-- Confirm the wording and disclosure permissions for the Xiangtan collaboration. Do not publish a partner's name, logo or private client information without permission.
-- Replace video placeholders with permission-cleared videos. Do not present synthetic concept films as genuine client work.
-- Technology cards describe research directions; replace them with verified technical details only when confirmed.
+## About
 
-## Add films
-Create a `videos` folder alongside `index.html`, add an approved compressed MP4, and edit the `films` array near the end of `index.html`. Set `src:'videos/memorial.mp4'` (matching the exact filename and capitalization) and update the title and description. Duplicate an object to add more films. If using a hosted video, use a direct HTTPS MP4 URL, or link to a permission-cleared external video page separately. Avoid publishing original family photographs and private recordings.
+This portfolio explores the intersection of artificial intelligence, human memory, product design, and digital memorial services.
 
-## Publish on GitHub Pages
-1. Sign in at https://github.com/new and create a public repository named `digital-human-portfolio`.
-2. Upload `index.html`, `README.md`, and any approved `videos/` assets to the repository root on the `main` branch. Do not upload the ZIP itself.
-3. Open Settings → Pages → Build and deployment → Source → Deploy from a branch. Select `main` and `/ (root)`, then Save.
-4. Open the published URL shown in Pages. Its usual format is `https://YOUR-USERNAME.github.io/digital-human-portfolio/`.
-5. Check the site without signing in and submit the working public URL to Canvas.
+My goal is to create meaningful digital experiences that preserve personal stories and family memories through AI-powered technology.
 
-Official documentation: https://docs.github.com/en/pages/quickstart
+## Featured Project
+
+### Digital Human Memorial Service — Xiangtan, China
+
+The digital human memorial collaboration in Xiangtan has been implemented, representing a practical application of AI technology within the memorial service industry.
+
+My contribution focuses on project initiation, business opportunity identification, product direction, and international market exploration.
+
+## Technology & Research
+
+- AI Digital Human Generation
+- Facial Identity Consistency
+- Photorealistic Image-to-Video Generation
+- Voice Synthesis and Lip Synchronization
+- Multilingual Digital Human Experiences
+- Human-Centered Product Design
+
+These areas represent the project's current technology research and future development direction.
+
+## Video Showcase
+
+### Digital Human Memorial — Prototype 01
+
+A digital memorial video featuring personal stories and family memories, presented with Chinese audio and English subtitles.
+
+[Watch the Video](./449_bilingual（1）.mp4)
+
+## Future Vision
+
+The next stage of development focuses on international expansion, beginning with the European market.
+
+- Develop multilingual digital human experiences.
+- Create culturally diverse digital human demonstrations.
+- Establish partnerships with international memorial service providers.
+- Explore sustainable business models.
+- Develop responsible and scalable AI memorial services.
+
+## Portfolio Website
+
+[Explore the Full Portfolio](https://suziteng02-ui.github.io/digital-human-portfolio/)
+
+---
+
+© 2026 Su Ziteng
