@@ -36,7 +36,7 @@ These areas represent the project's current technology research and future devel
 
 A digital memorial video featuring personal stories and family memories, presented with Chinese audio and English subtitles.
 
-[Watch the Video](./449_bilingual（1）.mp4)
+[Watch the Video](./449_bilingual(1).mp4)
 
 ## Future Vision
 
